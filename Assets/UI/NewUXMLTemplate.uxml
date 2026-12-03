@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; aspect-ratio: 1.777778;"/>
+    <ui:Image source="project://database/Resources/unity_builtin_extra?fileID=10305&amp;guid=0000000000000000f000000000000000&amp;type=0#Default-Checker" tint-color="rgb(0, 0, 0)" style="width: auto; align-items: flex-start; align-content: flex-end; align-self: flex-start; position: relative; bottom: auto; left: auto;">
+        <ui:Image source="project://database/Assets/UI/CharacterMiniTexture.asset?fileID=8600000&amp;guid=ee31b566dd41df646b2c684ab37267d7&amp;type=2#CharacterMiniTexture" style="width: auto; align-items: flex-start; align-content: flex-end; align-self: flex-start; position: relative; bottom: auto; left: auto;"/>
+    </ui:Image>
+</ui:UXML>
